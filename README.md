@@ -1,6 +1,6 @@
 # precision-search
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 A [Claude Code](https://code.claude.com) skill that replaces bare-word grep with **syntax-anchored patterns** — one precise hit instead of a dozen noisy matches.
 
@@ -103,4 +103,4 @@ See [evals/README.md](evals/README.md) for the layout and assertion definitions.
 
 ## License
 
-[MITNC-1.0](LICENSE) © 2026 esyion
+[MIT](LICENSE) © 2026 esyion

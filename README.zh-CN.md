@@ -1,6 +1,6 @@
 # precision-search
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 一个 [Claude Code](https://code.claude.com) skill：用**语法锚点 pattern** 替代裸词 grep——一次命中，而不是一堆噪音。
 
@@ -103,4 +103,4 @@ python evals/grade.py runs/your-iteration
 
 ## 许可
 
-[MITNC-1.0](LICENSE) © 2026 esyion
+[MIT](LICENSE) © 2026 esyion
